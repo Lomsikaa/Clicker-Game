@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital@0;1&family=Quicksand:wght@300..700&family=Roboto&display=swap');
+body{
+    margin: 0;
+    padding: 0;
+    display: grid;
+    place-items: center;
+    height: 100vh;
+    background-color: hsla(0, 0%, 0%, 0.8);
+    color: white;
+    user-select: none;
+    position: relative;
+    font-family: "Roboto", serif;
+}
+.main{
+    display: flex;
+    gap: 200px;
+    
+}
+.left h3{
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 50px;
+}
+.Gem-img{
+    width: 200px;
+}
+.Gem-img:hover{
+    cursor: pointer;
+    opacity: 0.8;
+}
+.Gem-img:active{
+    opacity: 0.6;
+    transform:  scale(1.15);
+}
+.upgrade-img{
+    width: 50px;
+}
+.upgrade-img:hover{
+    cursor: pointer;
+}
+.Gems{
+    width: 20px;
+    height: 20px;
+}
+.mid-section h4{
+    margin: 0;
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+.mid-section p{
+    margin: 0;
+}
+.upgrade{
+    margin-bottom: 20px;;
+    display: flex;
+    align-items: center;
+    width: 330px;
+    height: 60px;
+    border: 3px white solid;
+    justify-content: space-between;
+    padding: 10px 20px;
+    border-radius: 5px;
+    position: relative;
+}
+.cost-info{
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+.nextlvl{
+    position: absolute;
+    right: -105px;
+    background-color: rgb(90, 89, 90);
+    height: 80px;
+    width: 100px;
+    text-align: center;
+    display:none;
+}
+.nextlvl p{
+    padding: 0;
+    margin: 0;
+}
+.upgrade:hover .nextlvl{
+    display: block;
+}
+.nextlvlinfo{
+    display: inline;
+}
+.statistics{
+    position: absolute;
+    bottom: 0;
+    width: 450px;
+    padding: 30px;
+    border: 2px white solid;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    left: 50%;
+    transform: translate(-50%);
+}
+.texts{
+    display: flex;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 22px;
+    gap: 50px;
+
+}
+#gpc-text{
+    display: flex;
+    align-items: center;
+}
+#gps-text{
+display: flex;
+align-items: center;
+}
+.util-buttons{
+    position: absolute;
+    top: 10px;
+    right: 15px;
+}
+.util-button{
+    padding: 10px;
+    margin: 5px;
+    border-radius: 10px;
+    background-color: hsl(0, 8%, 51%);
+    color: white;
+    font-family: "Roboto", serif;
+}
+.util-button:hover{
+    opacity: 0.7;
+    cursor: pointer;
+}

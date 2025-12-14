@@ -1,0 +1,91 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClickerGame</title>
+    <link rel="stylesheet" href="ClickerGame.css">
+</head>
+<body>
+
+<div class="main">
+    <div class="left">
+        <h3>Gem:<div id="Gem-Amount">10000</div></h3>
+        <img src="Gem.png" class="Gem-img" onclick="increment()" draggable="false">
+    </div>
+    <div class="right">
+        <div class="upgrade">
+            <div class="left-section">
+                <img src="tap.png" class="upgrade-img" onclick="buyUpgrade(`clicker`)">
+            </div>
+            <div class="mid-section">
+                <h4>Clicker</h4>
+                <div class="cost-info">
+                    <p>Cost: <div id="cost1">10</div></p>
+                    <img src="Gem.png" class="Gems">
+                </div>
+            </div>
+            <div class="right-section">
+                Level <p id="level1">0</p>
+            </div>
+            <div class="nextlvl">
+                <p>+<div id="nextlvlinfo1">2</div> Per Click</p>
+            </div>
+        </div>
+
+
+        <div class="upgrade">
+            <div class="left-section">
+                <img src="pickaxe.png" class="upgrade-img" onclick="buyUpgrade(`pickaxe`)">
+            </div>
+            <div class="mid-section">
+                <h4>Pickaxe</h4>
+                <div class="cost-info">
+                    <p>Cost: <div id="cost2">130</div></p>
+                    <img src="Gem.png" class="Gems">
+                </div>
+            </div>
+            <div class="right-section">
+                Level <p id="level2">0</p>
+            </div>
+            <div class="nextlvl">
+                <p>+<div id="nextlvlinfo2">5</div> Gems  per 0.2 seconds</p>
+            </div>
+        </div>
+
+
+        <div class="upgrade">
+            <div class="left-section">
+                <img src="miner.png" class="upgrade-img" onclick="buyUpgrade(`miner`)">
+            </div>
+            <div class="mid-section">
+                <h4>Miner</h4>
+                <div class="cost-info">
+                    <p>Cost: <div id="cost3">250</div></p>
+                    <img src="Gem.png" class="Gems">
+                </div>
+            </div>
+            <div class="right-section">
+                Level <p id="level3">0</p>
+            </div>
+            <div class="nextlvl">
+                <p>+<div id="nextlvlinfo3">10</div> Gems  per 0.2 seconds</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="statistics">
+    <div class="texts">
+        <p>GPC: <div id="gpc-text">1</div></p>
+        <p>GPS: <div id="gps-text">0</div></p>
+    </div>
+</div>
+<div class="util-buttons">
+    <button class="util-button" onclick="save()">Save</button>
+    <button class="util-button" onclick="load()">Load</button>
+</div>
+
+
+<script src="ClickerGame.js"></script>
+</body>
+</html>
